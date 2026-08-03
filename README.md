@@ -1,16 +1,57 @@
-## Hi there 👋
+# Olá! Eu sou Juliana Ramos de Andrade 👋
 
-<!--
-**juandrar/juandrar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência de Dados – UNIVESP
 
-Here are some ideas to get you started:
+🔬 Doutora em Química – USP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Apaixonada por Dados, Estatística e Business Intelligence
+
+---
+
+## Sobre mim
+
+Tenho mais de 20 anos de experiência em pesquisa científica, análise de dados experimentais, estatística aplicada, gestão de projetos e qualidade.
+
+Atualmente estou direcionando minha carreira para Data Analytics, desenvolvendo projetos em Python, SQL, Power BI e Machine Learning.
+
+---
+
+## Tecnologias
+
+🐍 Python
+
+🗄 SQL
+
+📊 Power BI
+
+🐼 Pandas
+
+📈 Matplotlib
+
+🤖 Scikit-Learn
+
+💻 Git
+
+🌐 Flask
+
+⚛ React
+
+---
+
+## Atualmente estudando
+
+- Ciência de Dados (UNIVESP)
+- SQL
+- Power BI
+- Machine Learning
+- Visualização de Dados
+
+---
+
+## Contato
+
+💼 LinkedIn:
+www.linkedin.com/in/juliana-ramos-andrade
+
+📧 E-mail:
+juandra@gmail.com
